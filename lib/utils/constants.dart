@@ -1,0 +1,1 @@
+const String kBaseUrl = 'http://vtuapi.nasgroups.org/';
